@@ -135,4 +135,4 @@ R. Caye Daudt, B. Le Saux, A. Boulch, Y. Gousseau. "Urban Change Detection for M
 
 Sentinel-2 data: modified Copernicus Sentinel data (2015 to 2018). Dataset loading: TorchGeo.
 
-Authors: add your names here.
+Authors: Carla Stefanov, Eduard Nebunu, Diandra Dimitriu
